@@ -74,7 +74,7 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="40" height="40" alt="Apache Airflow"/><br>Apache Airflow<br><sub>Learning</sub>
     </td>
     <td align="center" width="110">
-      <img src="https://simpleicons.org](https://thesvg.org/icons/clickhouse/default.svg" width="40" height="40" alt="ClickHouse"/><br>ClickHouse<br><sub>Learning</sub>
+      <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/clickhouse.svg" width="40" height="40" alt="ClickHouse"/><br>ClickHouse<br><sub>Learning</sub>
     </td>
   </tr>
 </table>
